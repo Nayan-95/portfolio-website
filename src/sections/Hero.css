@@ -220,36 +220,122 @@
 
 /* Mobile */
 @media (max-width: 768px) {
+    .hero {
+        min-height: 100svh;
+        align-items: stretch;
+        flex-direction: column;
+    }
+
     .hero-canvas {
-        opacity: 0.35;
+        opacity: 0.22;
+    }
+
+    .hero-content {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        padding-top: clamp(80px, 20vw, 110px);
+        padding-bottom: clamp(60px, 12vw, 80px);
+        width: 100%;
+    }
+
+    .hero-text {
+        max-width: 100%;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .hero-greeting {
+        margin-bottom: 0.4rem;
+        font-size: 0.8rem;
+    }
+
+    .hero-name {
+        margin-bottom: 0.6rem;
+    }
+
+    .hero-role {
+        margin-bottom: 0.9rem;
+        min-height: 2rem;
     }
 
     .hero-bio {
-        display: none;
+        display: block;
+        font-size: 0.85rem;
+        line-height: 1.7;
+        max-width: 100%;
+        margin-bottom: 1.5rem;
+        color: var(--clr-text-muted);
+    }
+
+    .hero-actions {
+        margin-bottom: 1.5rem;
+        width: 100%;
+    }
+
+    .hero-socials {
+        gap: 0.65rem;
     }
 
     .scroll-indicator {
         display: none;
     }
-}
 
-/* Small phones */
+    .blob-1 {
+        width: 280px;
+        height: 280px;
+        top: -80px;
+        right: -80px;
+    }
+
+    .blob-2 {
+        width: 240px;
+        height: 240px;
+        bottom: -60px;
+        left: -60px;
+    }
+}
 @media (max-width: 480px) {
+    .hero-content {
+        padding-top: clamp(72px, 18vw, 96px);
+        padding-bottom: clamp(48px, 10vw, 64px);
+    }
+
     .hero-name {
-        font-size: clamp(2.6rem, 14vw, 4rem);
+        font-size: clamp(2.8rem, 13vw, 3.6rem);
+        margin-bottom: 0.5rem;
     }
 
     .hero-role {
-        font-size: clamp(1rem, 5vw, 1.3rem);
-        min-height: 1.8rem;
+        font-size: clamp(0.95rem, 4.5vw, 1.2rem);
+        min-height: 1.6rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .hero-bio {
+        font-size: 0.82rem;
+        margin-bottom: 1.25rem;
+        line-height: 1.65;
     }
 
     .hero-actions {
-        gap: 0.75rem;
+        flex-direction: row;
+        gap: 0.6rem;
+        margin-bottom: 1.25rem;
     }
 
     .hero-actions .btn {
         flex: 1;
         justify-content: center;
+        padding: 0.65rem 0.5rem;
+        font-size: 0.82rem;
+    }
+
+    .social-link {
+        width: 36px;
+        height: 36px;
+        font-size: 0.95rem;
     }
 }
